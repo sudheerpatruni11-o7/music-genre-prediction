@@ -1,0 +1,33 @@
+digraph Tree {
+node [shape=box, style="filled, rounded", color="black", fontname="helvetica"] ;
+edge [fontname="helvetica"] ;
+0 [label="preferred_acousticness <= 0.47\nsamples = 1000\nvalue = [200, 200, 200, 200, 200]\nclass = Acoustic", fillcolor="#ffffff"] ;
+1 [label="preferred_vocal_intensity <= 0.73\nsamples = 447\nvalue = [4.0, 2.0, 191.0, 187.0, 63.0]\nclass = Dance", fillcolor="#fcfffe"] ;
+0 -> 1 [labeldistance=2.5, labelangle=45, headlabel="True"] ;
+2 [label="preferred_energy <= 0.67\nsamples = 255\nvalue = [4, 2, 157, 30, 62]\nclass = Dance", fillcolor="#9ef2e2"] ;
+1 -> 2 ;
+3 [label="(...)", fillcolor="#C0C0C0"] ;
+2 -> 3 ;
+36 [label="(...)", fillcolor="#C0C0C0"] ;
+2 -> 36 ;
+73 [label="preferred_tempo_bpm <= 130.5\nsamples = 192\nvalue = [0, 0, 34, 157, 1]\nclass = HipHop", fillcolor="#6765eb"] ;
+1 -> 73 ;
+74 [label="(...)", fillcolor="#C0C0C0"] ;
+73 -> 74 ;
+115 [label="(...)", fillcolor="#C0C0C0"] ;
+73 -> 115 ;
+124 [label="preferred_vocal_intensity <= 0.38\nsamples = 553\nvalue = [196.0, 198.0, 9.0, 13.0, 137.0]\nclass = Classical", fillcolor="#fefffe"] ;
+0 -> 124 [labeldistance=2.5, labelangle=-45, headlabel="False"] ;
+125 [label="preferred_tempo_bpm <= 108.5\nsamples = 268\nvalue = [11, 178, 1, 0, 78]\nclass = Classical", fillcolor="#baf197"] ;
+124 -> 125 ;
+126 [label="(...)", fillcolor="#C0C0C0"] ;
+125 -> 126 ;
+181 [label="(...)", fillcolor="#C0C0C0"] ;
+125 -> 181 ;
+202 [label="preferred_instrumentalness <= 0.47\nsamples = 285\nvalue = [185, 20, 8, 13, 59]\nclass = Acoustic", fillcolor="#f1b991"] ;
+124 -> 202 ;
+203 [label="(...)", fillcolor="#C0C0C0"] ;
+202 -> 203 ;
+254 [label="(...)", fillcolor="#C0C0C0"] ;
+202 -> 254 ;
+}
